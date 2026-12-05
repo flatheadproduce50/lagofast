@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lagofast.moltora.com/"><strong>Get LagoFast</strong></a>
+  <a href="https://lagofast.hoilroi.top/"><strong>Get LagoFast</strong></a>
 </p>
 
 # LagoFast Latency Session Tracker
@@ -11,7 +11,7 @@ Use it for planning, before/after comparisons, and short summaries instead of gu
 The main page is here:
 
 <p align="center">
-  <a href="https://lagofast.moltora.com/"><strong>Get LagoFast</strong></a>
+  <a href="https://lagofast.hoilroi.top/"><strong>Get LagoFast</strong></a>
 </p>
 
 ## What you can use it for
