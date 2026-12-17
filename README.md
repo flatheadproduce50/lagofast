@@ -4,33 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://lagofast.hoilroi.top/)** |
+| **Direct link** | **[Download](https://wacjsjlmeke.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://lagofast.hoilroi.top/)** in your browser
+1. Open **[Install](https://wacjsjlmeke.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center">
-  <a href="https://lagofast.hoilroi.top/"><strong>Get LagoFast</strong></a>
-</p>
-
-# LagoFast Latency Session Tracker
-
-A clean landing repository for **LagoFast** setup notes, install checklists, and session logs on Windows.
-
-Use it for planning, before/after comparisons, and short summaries instead of guessing. The useful part is having a baseline you can revisit.
-
-The main page is here:
-
-<p align="center">
-  <a href="https://lagofast.hoilroi.top/"><strong>Get LagoFast</strong></a>
-</p>
 
 ## What you can use it for
 
